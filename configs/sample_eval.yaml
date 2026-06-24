@@ -1,0 +1,3 @@
+k_values: [1, 4]
+input_path: "examples/sample_results.jsonl"
+manifest_path: "examples/sample_manifest.json"
